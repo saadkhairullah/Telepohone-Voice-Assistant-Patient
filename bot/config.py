@@ -46,14 +46,10 @@ PATIENT_INSURANCE = os.getenv("PATIENT_INSURANCE", "Blue Cross Blue Shield")
 # Hard cap on call length so a looping agent can't drag a call past the target 1-3 min window.
 MAX_CALL_SECONDS = int(os.getenv("MAX_CALL_SECONDS", "240"))  # 4 min
 
-# VAD just feeds speech boundaries to the smart-turn model now (which makes the real end-of-turn
-# call). stop_secs is the silence the VAD needs to mark speech ended. start_secs is left at the
-# Silero default so the agent's (often choppy) speech is detected immediately and the bot yields
-# fast instead of talking over it.
+# How long (seconds) of silence before the bot treats the agent's turn as finished — set long
+# enough to sit through the agent's mid-sentence pauses so the bot doesn't cut it off.
 VAD_STOP_SECS = float(os.getenv("VAD_STOP_SECS", "1.8"))
-# Noise gate on incoming audio: silences chunks quieter than this RMS (blocks typing noise before
-# VAD/STT see it). Higher = blocks more (risks clipping quiet speech); 0 = disabled.
-NOISE_GATE_RMS = float(os.getenv("NOISE_GATE_RMS", "200"))
+
 # Server / tunnel
 PORT = int(os.getenv("PORT", "8765"))
 PUBLIC_BASE_URL = os.getenv("PUBLIC_BASE_URL", "")  # the cloudflared tunnel URL, e.g. https://xxxx.trycloudflare.com

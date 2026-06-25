@@ -29,7 +29,6 @@ from pipecat.transports.websocket.fastapi import FastAPIWebsocketParams, FastAPI
 from starlette.websockets import WebSocket
 
 from bot import config
-from bot.noise_gate import NoiseGateFilter
 from bot.persona import build_system_prompt
 from bot.scenario import ScenarioConfig
 from bot.text_filter import StageDirectionFilter
@@ -59,9 +58,6 @@ def build_pipeline_task(
             audio_out_enabled=True,
             add_wav_header=False,
             vad_analyzer=SileroVADAnalyzer(params=VADParams(stop_secs=config.VAD_STOP_SECS)),
-            audio_in_filter=(
-                NoiseGateFilter(config.NOISE_GATE_RMS) if config.NOISE_GATE_RMS > 0 else None
-            ),
             serializer=serializer,
         ),
     )
