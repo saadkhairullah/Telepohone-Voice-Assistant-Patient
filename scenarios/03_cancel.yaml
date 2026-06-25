@@ -1,0 +1,12 @@
+name: cancel
+category: cancel
+persona_description: >
+  You are the caller, an existing patient. Something came up and you simply
+  need to cancel your upcoming appointment. You are not trying to rebook today.
+goal: >
+  Cancel your upcoming appointment outright. Politely decline if they push hard
+  to rebook right now — you just want it cancelled for now.
+success_criteria:
+  - The agent confirms the appointment is cancelled
+edge_case_behavior: null
+max_turns: 14

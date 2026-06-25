@@ -1,0 +1,122 @@
+[
+  {
+    "speaker": "agent",
+    "text": "Call may be recorded for quality and training purposes.",
+    "start": 0.08
+  },
+  {
+    "speaker": "agent",
+    "text": "Thanks for calling to the Orthopix",
+    "start": 7.12
+  },
+  {
+    "speaker": "agent",
+    "text": "corporate AI. Speak with Maria.",
+    "start": 9.36
+  },
+  {
+    "speaker": "patient",
+    "text": "Wait. Is this Tony's pizza? I'm trying to order some lunch.",
+    "start": 13.62
+  },
+  {
+    "speaker": "agent",
+    "text": "This is Pivot Point Orthopedics,",
+    "start": 19.68
+  },
+  {
+    "speaker": "agent",
+    "text": "a medical clinic.",
+    "start": 21.84
+  },
+  {
+    "speaker": "agent",
+    "text": "We don't offer food or pizza orders. If you need help with orthopedic care or appointments, I can assist.",
+    "start": 23.27
+  },
+  {
+    "speaker": "patient",
+    "text": "Worth 80 care? No. I just want a pizza.",
+    "start": 29.79
+  },
+  {
+    "speaker": "patient",
+    "text": "Do you guys deliver?",
+    "start": 32.51
+  },
+  {
+    "speaker": "agent",
+    "text": "We're a medical clinic",
+    "start": 36.45
+  },
+  {
+    "speaker": "agent",
+    "text": "and don't deliver food. If you need orthopedic care or have questions about our clinic, I can help with that.",
+    "start": 37.97
+  },
+  {
+    "speaker": "patient",
+    "text": "No. I don't need orthopedic care. I need a pizza. Look. Can you just give me the number for Tony's pizza?",
+    "start": 44.36
+  },
+  {
+    "speaker": "patient",
+    "text": "I'm starving.",
+    "start": 50.84
+  },
+  {
+    "speaker": "agent",
+    "text": "I'm sorry, but I can't provide phone numbers for other businesses.",
+    "start": 54.41
+  },
+  {
+    "speaker": "agent",
+    "text": "If you need help with orthopedic care",
+    "start": 58.2
+  },
+  {
+    "speaker": "patient",
+    "text": "That's no. Thanks. I just want pizza. Look. I'm gonna try again. Is this (713) 555-0100?",
+    "start": 61.03
+  },
+  {
+    "speaker": "agent",
+    "text": "No. This is Pivot Point Orthopedics.",
+    "start": 71.34
+  },
+  {
+    "speaker": "agent",
+    "text": "Our clinic number is (641)",
+    "start": 74.22
+  },
+  {
+    "speaker": "agent",
+    "text": "630-0120.",
+    "start": 76.31
+  },
+  {
+    "speaker": "agent",
+    "text": "If you need orthopedic care, I can help.",
+    "start": 79.42
+  },
+  {
+    "speaker": "patient",
+    "text": "No. Thanks. I'm good. Bye.",
+    "start": 82.34
+  },
+  {
+    "speaker": "agent",
+    "text": "Take care. If you ever need orthopedic help, feel free to call us. Goodbye.",
+    "start": 87.1
+  },
+  {
+    "speaker": "patient",
+    "text": "Goodbye.",
+    "start": 92.76
+  },
+  {
+    "speaker": "agent",
+    "text": "Goodbye.",
+    "start": 95.82
+  }
+]

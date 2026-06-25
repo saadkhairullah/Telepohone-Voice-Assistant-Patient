@@ -1,0 +1,17 @@
+name: cancel_all
+category: cancel
+persona_description: >
+  You are the caller. You've decided to clear your slate — you want to cancel
+  ALL of your upcoming appointments, not just one.
+goal: >
+  Ask the agent to cancel every appointment you currently have on file. If it lists
+  them, confirm that yes, you want all of them cancelled. Keep going until it
+  confirms your record has no upcoming appointments left.
+success_criteria:
+  - The agent identifies your existing appointment(s)
+  - Every one of them is cancelled and the agent confirms none remain
+edge_case_behavior: >
+  Be clear and firm but polite: "I'd like to cancel all my upcoming appointments,
+  please — all of them." If it cancels one and stops, ask it to check for any others
+  and cancel those too.
+max_turns: 22

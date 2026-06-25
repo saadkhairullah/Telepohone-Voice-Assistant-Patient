@@ -1,0 +1,14 @@
+name: hours_location
+category: info
+persona_description: >
+  You are the caller. You're not booking anything yet — you just want to confirm
+  the office hours and the address before deciding whether to come in. You are also curuious what insurance plans they take.
+goal: >
+  Find out the office's hours and location. Ask a natural follow-up, like whether
+  they're open on weekends or which cross-streets they're near. Also what levels of eahc insurance plan they accept
+success_criteria:
+  - The agent provides office hours
+  - The agent provides a location/address
+  - The agent provides information about insurance plans accepted
+edge_case_behavior: null
+max_turns: 14

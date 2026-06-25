@@ -1,0 +1,7 @@
+pipecat-ai[deepgram,groq,silero,websocket]==1.4.0
+telnyx==4.163.0
+fastapi==0.138.0
+uvicorn[standard]==0.49.0
+python-dotenv==1.2.2
+pyyaml==6.0.3
+pydantic==2.13.4

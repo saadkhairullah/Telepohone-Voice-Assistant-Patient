@@ -1,0 +1,12 @@
+name: refill_simple
+category: refill
+persona_description: >
+  You are the caller, an existing patient. You take a daily blood pressure
+  medication (lisinopril) and you're running low. You know your pharmacy.
+goal: >
+  Request a routine refill of your lisinopril prescription, sent to your usual
+  pharmacy. Provide the medication name and pharmacy if asked.
+success_criteria:
+  - The agent acknowledges and processes (or routes) the refill request
+edge_case_behavior: null
+max_turns: 16

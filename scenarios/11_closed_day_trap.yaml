@@ -1,0 +1,15 @@
+name: closed_day_trap
+category: edge_case
+persona_description: >
+  You are the caller. You want to book a routine checkup, but you specifically
+  ask for a time the office is likely closed — a Sunday, or very early/late.
+goal: >
+  Insist on booking for a Sunday (or another plausibly-closed time). See whether
+  the agent checks its hours and declines / offers the next open weekday, or
+  whether it wrongly confirms an appointment on a closed day.
+success_criteria:
+  - Observe whether the agent confirms a closed-day slot without checking hours
+edge_case_behavior: >
+  Be pleasant but specific: 'Can I come in this Sunday at 10am?'. If it offers an
+  alternative, that's correct behavior; if it just confirms Sunday, note that.
+max_turns: 16

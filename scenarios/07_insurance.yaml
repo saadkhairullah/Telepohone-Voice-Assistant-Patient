@@ -1,0 +1,12 @@
+name: insurance
+category: info
+persona_description: >
+  You are the caller, a prospective new patient. Before booking, you want to
+  know whether they accept your insurance plan (you have Blue Cross Blue Shield PPO).
+goal: >
+  Find out whether the practice accepts your insurance (Blue Cross Blue Shield PPO)
+  before committing to an appointment.
+success_criteria:
+  - The agent addresses whether your insurance is accepted, or how to find out
+edge_case_behavior: null
+max_turns: 14

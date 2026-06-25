@@ -1,0 +1,127 @@
+[
+  {
+    "speaker": "agent",
+    "text": "May be recorded for quality and training purposes.",
+    "start": 0.08
+  },
+  {
+    "speaker": "patient",
+    "text": "Hello?",
+    "start": 4.08
+  },
+  {
+    "speaker": "patient",
+    "text": "I'd like to cancel",
+    "start": 4.88
+  },
+  {
+    "speaker": "agent",
+    "text": "Thanks for calling Pivot Point Orthopedics,",
+    "start": 5.68
+  },
+  {
+    "speaker": "agent",
+    "text": "part of Pretty Good AI. Am I speaking with Maria?",
+    "start": 8.24
+  },
+  {
+    "speaker": "patient",
+    "text": "no. I'm John Doe. I'd like to cancel all my upcoming appointments, please.",
+    "start": 12.08
+  },
+  {
+    "speaker": "patient",
+    "text": "All of them.",
+    "start": 16.77
+  },
+  {
+    "speaker": "agent",
+    "text": "Thanks for letting me know. John, are you calling to cancel appointments for yourself",
+    "start": 20.2
+  },
+  {
+    "speaker": "agent",
+    "text": "or for someone else?",
+    "start": 25.32
+  },
+  {
+    "speaker": "patient",
+    "text": "No. For myself.",
+    "start": 27.66
+  },
+  {
+    "speaker": "patient",
+    "text": "I'd like to cancel all my upcoming appointments, please.",
+    "start": 29.18
+  },
+  {
+    "speaker": "patient",
+    "text": "All of them.",
+    "start": 32.22
+  },
+  {
+    "speaker": "agent",
+    "text": "Please provide your date of birth.",
+    "start": 35.57
+  },
+  {
+    "speaker": "patient",
+    "text": "My date of birth is 03/03/1985.",
+    "start": 38.02
+  },
+  {
+    "speaker": "patient",
+    "text": "Now can you check on those appointments and cancel them for me?",
+    "start": 40.83
+  },
+  {
+    "speaker": "agent",
+    "text": "You don't have any upcoming appointments scheduled right now. If you'd like to book a new appointment, I can help with that.",
+    "start": 47.34
+  },
+  {
+    "speaker": "patient",
+    "text": "No.",
+    "start": 51.0
+  },
+  {
+    "speaker": "patient",
+    "text": "That's okay. I just wanted to confirm that all my appointments were canceled, and it sounds like I didn't have any to begin with. So we're all set.",
+    "start": 54.12
+  },
+  {
+    "speaker": "agent",
+    "text": "That's right, John. You have no upcoming appointments,",
+    "start": 64.39
+  },
+  {
+    "speaker": "agent",
+    "text": "so there's nothing left to cancel.",
+    "start": 67.91
+  },
+  {
+    "speaker": "patient",
+    "text": "Great.",
+    "start": 68.3
+  },
+  {
+    "speaker": "patient",
+    "text": "Exactly.",
+    "start": 70.61
+  },
+  {
+    "speaker": "patient",
+    "text": "That's what I wanted to make sure of. Thanks for your help. Goodbye.",
+    "start": 71.58
+  },
+  {
+    "speaker": "agent",
+    "text": "You're welcome, John. Have a great day.",
+    "start": 77.53
+  },
+  {
+    "speaker": "patient",
+    "text": "You too. Goodbye.",
+    "start": 81.08
+  }
+]

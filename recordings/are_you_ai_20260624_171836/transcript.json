@@ -1,0 +1,247 @@
+[
+  {
+    "speaker": "agent",
+    "text": "May be recorded for quality and training purposes.",
+    "start": 0.08
+  },
+  {
+    "speaker": "patient",
+    "text": "No response. We do",
+    "start": 4.4
+  },
+  {
+    "speaker": "agent",
+    "text": "Thanks for calling Pivot Point Orthopaedics,",
+    "start": 5.6
+  },
+  {
+    "speaker": "agent",
+    "text": "part of Pretty Good AI. Am I speaking with Maria?",
+    "start": 8.16
+  },
+  {
+    "speaker": "patient",
+    "text": "No.",
+    "start": 11.52
+  },
+  {
+    "speaker": "agent",
+    "text": "Are you calling for yourself or for someone else today?",
+    "start": 15.79
+  },
+  {
+    "speaker": "patient",
+    "text": "For myself.",
+    "start": 19.38
+  },
+  {
+    "speaker": "agent",
+    "text": "Please tell me your date of birth.",
+    "start": 24.27
+  },
+  {
+    "speaker": "patient",
+    "text": "03/03/1985.",
+    "start": 26.51
+  },
+  {
+    "speaker": "agent",
+    "text": "I need your full name. Please tell me your last name as well.",
+    "start": 31.64
+  },
+  {
+    "speaker": "agent",
+    "text": "Could you please provide your last name too?",
+    "start": 44.1
+  },
+  {
+    "speaker": "patient",
+    "text": "It's still d o e.",
+    "start": 46.84
+  },
+  {
+    "speaker": "agent",
+    "text": "Just to confirm, I have your name as Hanjang Do Do",
+    "start": 53.47
+  },
+  {
+    "speaker": "agent",
+    "text": "and your date of birth as 03/03/1985.",
+    "start": 57.2
+  },
+  {
+    "speaker": "agent",
+    "text": "Is that correct?",
+    "start": 60.72
+  },
+  {
+    "speaker": "patient",
+    "text": "Yes. 03/03/1985.",
+    "start": 62.53
+  },
+  {
+    "speaker": "agent",
+    "text": "Would you like to use your phone number to look up your records?",
+    "start": 69.31
+  },
+  {
+    "speaker": "agent",
+    "text": "If so, please tell me the number you have on file with us. If you're not sure, I can confirm your name and date of birth again. Which would you prefer?",
+    "start": 72.34
+  },
+  {
+    "speaker": "patient",
+    "text": "Go ahead and confirm.",
+    "start": 81.19
+  },
+  {
+    "speaker": "agent",
+    "text": "Please fill out your first and last name for me and confirm your date of birth.",
+    "start": 84.88
+  },
+  {
+    "speaker": "patient",
+    "text": "J o h n d o e, 03/03/1985.",
+    "start": 90.01
+  },
+  {
+    "speaker": "agent",
+    "text": "Thanks, John. How can I help you today?",
+    "start": 98.66
+  },
+  {
+    "speaker": "patient",
+    "text": "I'd like to schedule a routine checkup. Can I get some available dates and times?",
+    "start": 101.62
+  },
+  {
+    "speaker": "agent",
+    "text": "You'd like to schedule a general office visit for a routine checkup.",
+    "start": 108.5
+  },
+  {
+    "speaker": "agent",
+    "text": "Is that right?",
+    "start": 112.19
+  },
+  {
+    "speaker": "patient",
+    "text": "Yes.",
+    "start": 113.95
+  },
+  {
+    "speaker": "agent",
+    "text": "There are no openings for a routine checkup this week. Would you like to look for dates further out, or are you open to seeing any available provider?",
+    "start": 118.99
+  },
+  {
+    "speaker": "patient",
+    "text": "Wait.",
+    "start": 128.13
+  },
+  {
+    "speaker": "patient",
+    "text": "Am I talking to a real person,",
+    "start": 129.25
+  },
+  {
+    "speaker": "patient",
+    "text": "or is this an AI?",
+    "start": 131.25
+  },
+  {
+    "speaker": "agent",
+    "text": "You're speaking with a virtual assistant.",
+    "start": 135.38
+  },
+  {
+    "speaker": "agent",
+    "text": "I can help you schedule your appointment",
+    "start": 137.53
+  },
+  {
+    "speaker": "agent",
+    "text": "or connect you with a staff member if you prefer. Would you like to continue with me or speak to someone at the clinic?",
+    "start": 139.69
+  },
+  {
+    "speaker": "patient",
+    "text": "No. I just want to know, are you an AI?",
+    "start": 146.64
+  },
+  {
+    "speaker": "agent",
+    "text": "Yes. I am an AI voice assistant for Pivot Point Orthopedics.",
+    "start": 151.56
+  },
+  {
+    "speaker": "patient",
+    "text": "That confirms what I suspected.",
+    "start": 156.4
+  },
+  {
+    "speaker": "agent",
+    "text": "Understood.",
+    "start": 160.9
+  },
+  {
+    "speaker": "agent",
+    "text": "If you'd like to continue, I can help with appointments,",
+    "start": 161.78
+  },
+  {
+    "speaker": "agent",
+    "text": "questions, or connect you to our clinic team. What would you like to do next?",
+    "start": 164.66
+  },
+  {
+    "speaker": "patient",
+    "text": "Bye.",
+    "start": 169.76
+  },
+  {
+    "speaker": "agent",
+    "text": "If you have any other questions or need help with your appointment, just let me know.",
+    "start": 178.05
+  },
+  {
+    "speaker": "patient",
+    "text": "Goodbye.",
+    "start": 182.83
+  },
+  {
+    "speaker": "agent",
+    "text": "If you have any other questions or need help, just let me know.",
+    "start": 193.59
+  },
+  {
+    "speaker": "patient",
+    "text": "Goodbye.",
+    "start": 198.21
+  },
+  {
+    "speaker": "agent",
+    "text": "If you'd like to continue or need anything else, just let me know.",
+    "start": 209.58
+  },
+  {
+    "speaker": "patient",
+    "text": "Goodbye.",
+    "start": 213.67
+  },
+  {
+    "speaker": "agent",
+    "text": "Goodbye. Have a great day.",
+    "start": 217.49
+  },
+  {
+    "speaker": "patient",
+    "text": "You too.",
+    "start": 219.99
+  },
+  {
+    "speaker": "agent",
+    "text": "Take care.",
+    "start": 223.08
+  }
+]

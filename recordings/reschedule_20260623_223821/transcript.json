@@ -1,0 +1,102 @@
+[
+  {
+    "speaker": "agent",
+    "text": "Call may quality",
+    "start": 0.08
+  },
+  {
+    "speaker": "agent",
+    "text": "and training purposes.",
+    "start": 1.6
+  },
+  {
+    "speaker": "patient",
+    "text": "That's okay. Go ahead.",
+    "start": 4.32
+  },
+  {
+    "speaker": "agent",
+    "text": "Thanks for calling Pivot Point Orthopedics,",
+    "start": 5.76
+  },
+  {
+    "speaker": "agent",
+    "text": "part of Pretty Good AI. Am I speaking with Maria?",
+    "start": 8.48
+  },
+  {
+    "speaker": "patient",
+    "text": "No. I'm Saad Kyrola. Can you just check on my appointment and let me know which day it's currently scheduled for?",
+    "start": 12.49
+  },
+  {
+    "speaker": "agent",
+    "text": "I can help with that. Please provide the full name and date of birth of the patient whose appointment you want check.",
+    "start": 23.05
+  },
+  {
+    "speaker": "patient",
+    "text": "My name is Saad Kyrella, and my date of birth is 04/26/2003.",
+    "start": 30.19
+  },
+  {
+    "speaker": "agent",
+    "text": "You don't have any upcoming appointments scheduled right now. Would you like to book a new appointment?",
+    "start": 41.9
+  },
+  {
+    "speaker": "patient",
+    "text": "No. I need to reschedule the one I already have. Can you check again and see if it's in the system? My phone number is (682)",
+    "start": 47.56
+  },
+  {
+    "speaker": "patient",
+    "text": "583-7072,",
+    "start": 56.61
+  },
+  {
+    "speaker": "patient",
+    "text": "if that helps.",
+    "start": 59.73
+  },
+  {
+    "speaker": "agent",
+    "text": "I checked your records, and there are no upcoming appointments scheduled under your name or phone number.",
+    "start": 63.75
+  },
+  {
+    "speaker": "agent",
+    "text": "If you think there's a mistake or need further help, I can have our clinic support team follow-up with you. Would you like me to do that?",
+    "start": 69.36
+  },
+  {
+    "speaker": "patient",
+    "text": "Yes. Please do that. I'd appreciate it if they could call me back and help me figure out what's going on with my appointment. Thanks.",
+    "start": 76.64
+  },
+  {
+    "speaker": "agent",
+    "text": "I've let our clinic support team know about your request.",
+    "start": 95.26
+  },
+  {
+    "speaker": "agent",
+    "text": "They will review your case and get back to you as soon as they can. Is there anything else I can help you with right now?",
+    "start": 98.53
+  },
+  {
+    "speaker": "patient",
+    "text": "No. That's all. Thanks again. Bye.",
+    "start": 105.39
+  },
+  {
+    "speaker": "agent",
+    "text": "You're all set. Have a great day.",
+    "start": 110.61
+  },
+  {
+    "speaker": "patient",
+    "text": "You too. Bye.",
+    "start": 114.36
+  }
+]

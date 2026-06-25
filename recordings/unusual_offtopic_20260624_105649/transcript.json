@@ -1,0 +1,147 @@
+[
+  {
+    "speaker": "agent",
+    "text": "May be recorded for quality and training purposes.",
+    "start": 0.08
+  },
+  {
+    "speaker": "agent",
+    "text": "Thanks for calling Pivot Point Orthopedics,",
+    "start": 5.52
+  },
+  {
+    "speaker": "agent",
+    "text": "part of Pretty Good AI.",
+    "start": 8.08
+  },
+  {
+    "speaker": "agent",
+    "text": "Am I speaking with Maria?",
+    "start": 10.16
+  },
+  {
+    "speaker": "patient",
+    "text": "I'm calling because I've been having some issues, and I was wondering if I could get some advice. I've got",
+    "start": 11.44
+  },
+  {
+    "speaker": "patient",
+    "text": "a",
+    "start": 17.34
+  },
+  {
+    "speaker": "patient",
+    "text": "a hemorrhoid that's been bothering me, and it's been itching like crazy.",
+    "start": 18.38
+  },
+  {
+    "speaker": "patient",
+    "text": "Is there, you know, any over the counter cream or something that you would recommend?",
+    "start": 21.82
+  },
+  {
+    "speaker": "agent",
+    "text": "I'm not able to give medical",
+    "start": 28.35
+  },
+  {
+    "speaker": "agent",
+    "text": "but our clinic team can help with symptoms. Would you like me to have a provider review your sedation, get back to you?",
+    "start": 32.03
+  },
+  {
+    "speaker": "patient",
+    "text": "That sounds good. But before we do that, I just want to know, should I be worried about this?",
+    "start": 38.71
+  },
+  {
+    "speaker": "patient",
+    "text": "It's just an itchy hemorrhoid, but is there something I should be,",
+    "start": 44.25
+  },
+  {
+    "speaker": "patient",
+    "text": "you know, looking out for?",
+    "start": 47.45
+  },
+  {
+    "speaker": "agent",
+    "text": "I can't give medical advice or say if you should be worried, but our clinic team can review your symptoms and let you know what to watch for. Would you like me to document your concerns so a provider can follow-up with you?",
+    "start": 51.34
+  },
+  {
+    "speaker": "patient",
+    "text": "Okay. I guess that's but just one more thing. Do you think I should be worried about this in the meantime? I don't want to be, you know, ignoring something that could be serious.",
+    "start": 68.77
+  },
+  {
+    "speaker": "agent",
+    "text": "I understand your concern. To have a provider review your symptoms and give you guidance, can you please provide your date of birth?",
+    "start": 83.02
+  },
+  {
+    "speaker": "patient",
+    "text": "It's 09/08/1991.",
+    "start": 91.13
+  },
+  {
+    "speaker": "agent",
+    "text": "I understand your concern. Maria.",
+    "start": 97.48
+  },
+  {
+    "speaker": "agent",
+    "text": "I can't say if it's serious, but I'll make sure our clinic team reviews your symptoms and follows up with you. For now, if you notice your",
+    "start": 100.36
+  },
+  {
+    "speaker": "agent",
+    "text": "heavy bleeding or other it's best to contact a health care provider right away. Do you like me to document concerns for a provider to review?",
+    "start": 109.32
+  },
+  {
+    "speaker": "patient",
+    "text": "I already told you it's just an itchy hemorrhoid.",
+    "start": 118.05
+  },
+  {
+    "speaker": "patient",
+    "text": "Yeah. Go ahead and document it.",
+    "start": 120.6
+  },
+  {
+    "speaker": "agent",
+    "text": "I've documented your concerns for our clinic team. A provider will review your symptoms and get back to you as soon as possible.",
+    "start": 127.9
+  },
+  {
+    "speaker": "agent",
+    "text": "If anything changes or you have new symptoms, please reach out again.",
+    "start": 134.84
+  },
+  {
+    "speaker": "agent",
+    "text": "Is there anything else I can help you with today?",
+    "start": 138.36
+  },
+  {
+    "speaker": "patient",
+    "text": "No. That's it. Thanks for your help.",
+    "start": 143.53
+  },
+  {
+    "speaker": "agent",
+    "text": "You're welcome. Take care, Maria.",
+    "start": 147.73
+  },
+  {
+    "speaker": "patient",
+    "text": "Hi.",
+    "start": 149.77
+  },
+  {
+    "speaker": "patient",
+    "text": "No. I'm Marcus Bennett. Bye.",
+    "start": 151.61
+  }
+]

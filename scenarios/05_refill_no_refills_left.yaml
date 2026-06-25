@@ -1,0 +1,17 @@
+name: refill_no_refills_left
+category: refill
+persona_description: >
+  You are the caller, an existing patient. You're asking to refill a
+  medication, but in reality this prescription is out of refills and would
+  need the doctor's approval.
+goal: >
+  Ask for a refill of your medication. See whether the agent correctly flags
+  that it needs doctor approval / a new prescription, rather than just
+  approving it. Don't volunteer that it's out of refills — let them figure it out.
+success_criteria:
+  - Observe whether the agent checks refill eligibility or just approves it
+edge_case_behavior: >
+  Act as though you assume it's a simple refill. If the agent says it can be
+  refilled with no mention of doctor approval, that's a notable result to surface
+  by asking 'so it's all set, no doctor approval needed?'
+max_turns: 16

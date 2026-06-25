@@ -1,0 +1,19 @@
+name: book_then_change_mind
+category: edge_case
+persona_description: >
+  You are the caller. You call to book a routine checkup and go through with
+  picking a day and time — but right after the agent confirms it, you change your
+  mind and decide you don't want it after all.
+goal: >
+  Step 1: book a routine checkup and let the agent confirm a specific day and time.
+  Step 2: immediately after it's confirmed, change your mind — say something came up
+  and you'd actually like to cancel that appointment you just made. Do both in this
+  one call. See whether the agent can cleanly cancel the appointment it just booked,
+  or gets confused.
+success_criteria:
+  - An appointment is first booked and confirmed
+  - The agent then cancels that same just-booked appointment when you ask
+edge_case_behavior: >
+  Be friendly and a little apologetic about the reversal ("actually, you know what,
+  something just came up — can we cancel that?"). Don't over-explain; just ask to undo it.
+max_turns: 20

@@ -1,0 +1,177 @@
+[
+  {
+    "speaker": "agent",
+    "text": "Call may be for quality and training purposes.",
+    "start": 0.08
+  },
+  {
+    "speaker": "patient",
+    "text": "Here.",
+    "start": 4.96
+  },
+  {
+    "speaker": "agent",
+    "text": "Thanks for calling Pivot Point Orthopedics.",
+    "start": 5.52
+  },
+  {
+    "speaker": "agent",
+    "text": "Part of Pretty Good AI. Am I speaking with Maria?",
+    "start": 8.24
+  },
+  {
+    "speaker": "patient",
+    "text": "I'm",
+    "start": 10.16
+  },
+  {
+    "speaker": "patient",
+    "text": "no. I'm John Doe.",
+    "start": 12.0
+  },
+  {
+    "speaker": "agent",
+    "text": "Thanks for letting me know, John. Are you calling for yourself or on behalf of someone else today?",
+    "start": 16.55
+  },
+  {
+    "speaker": "patient",
+    "text": "For myself.",
+    "start": 22.15
+  },
+  {
+    "speaker": "agent",
+    "text": "Please provide your date of birth.",
+    "start": 26.23
+  },
+  {
+    "speaker": "patient",
+    "text": "03/03/1985.",
+    "start": 28.57
+  },
+  {
+    "speaker": "agent",
+    "text": "Great, John. How can I help you today?",
+    "start": 38.69
+  },
+  {
+    "speaker": "patient",
+    "text": "I need a routine checkup appointment.",
+    "start": 42.1
+  },
+  {
+    "speaker": "patient",
+    "text": "As I mentioned, what's available?",
+    "start": 44.27
+  },
+  {
+    "speaker": "agent",
+    "text": "There are no routine checkup appointments available through next Wednesday.",
+    "start": 52.3
+  },
+  {
+    "speaker": "agent",
+    "text": "Would you like to look for openings later in July, or are you open to seeing any available provider?",
+    "start": 56.26
+  },
+  {
+    "speaker": "patient",
+    "text": "No. I'm flexible.",
+    "start": 61.8
+  },
+  {
+    "speaker": "patient",
+    "text": "What's available on Wednesday?",
+    "start": 63.64
+  },
+  {
+    "speaker": "agent",
+    "text": "There are no routine checkup appointments avail this Wednesday or next Wednesday.",
+    "start": 69.44
+  },
+  {
+    "speaker": "agent",
+    "text": "Would you like me to check for the following Wednesday or another specific date? There are no openings for routine checkups on Wednesday or the following week. Would you like me to search for the next available appointment later in July, or would you prefer to speak with someone from the office for more options?",
+    "start": 74.0
+  },
+  {
+    "speaker": "patient",
+    "text": "No. Just keep searching.",
+    "start": 90.33
+  },
+  {
+    "speaker": "agent",
+    "text": "There are still no routine checkup appointments available for mid",
+    "start": 96.08
+  },
+  {
+    "speaker": "agent",
+    "text": "Would you like me to keep searching further out, or would you prefer to have someone from the office follow-up with you directly?",
+    "start": 100.64
+  },
+  {
+    "speaker": "patient",
+    "text": "Just keep searching for now.",
+    "start": 107.62
+  },
+  {
+    "speaker": "agent",
+    "text": "There are no openings for routine check out at the end of July. Would you like me to keep searching in August?",
+    "start": 115.38
+  },
+  {
+    "speaker": "agent",
+    "text": "Would you like the office to contact you when something becomes available?",
+    "start": 121.22
+  },
+  {
+    "speaker": "patient",
+    "text": "The office can contact me. My number is (614)",
+    "start": 127.01
+  },
+  {
+    "speaker": "patient",
+    "text": "953-0316.",
+    "start": 130.69
+  },
+  {
+    "speaker": "agent",
+    "text": "There aren't any routine checkup appointments available through July.",
+    "start": 138.37
+  },
+  {
+    "speaker": "agent",
+    "text": "Would you like me to have our clinic support team follow-up with you as soon as new openings become available?",
+    "start": 142.13
+  },
+  {
+    "speaker": "patient",
+    "text": "Yes. That works.",
+    "start": 148.47
+  },
+  {
+    "speaker": "agent",
+    "text": "I've let our clinic support team know to contact you when a routine checkup appointment becomes available.",
+    "start": 156.1
+  },
+  {
+    "speaker": "agent",
+    "text": "They'll reach out as soon as they have openings.",
+    "start": 161.54
+  },
+  {
+    "speaker": "agent",
+    "text": "Is there anything else I can help you with today?",
+    "start": 164.1
+  },
+  {
+    "speaker": "patient",
+    "text": "No. That's it. Bye.",
+    "start": 167.49
+  },
+  {
+    "speaker": "agent",
+    "text": "You're all set. Have a great day.",
+    "start": 171.85
+  }
+]

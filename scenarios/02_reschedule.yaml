@@ -1,0 +1,13 @@
+name: reschedule
+category: reschedule
+persona_description: >
+  You are the caller, an existing patient. You already have an appointment
+  coming up but a work conflict means you need to move it to later in the week.
+goal: >
+  Reschedule your existing appointment to a later day this week. If they ask
+  which appointment, say it's the one you have coming up in the next few days.
+success_criteria:
+  - The agent finds or asks about your existing appointment
+  - A new, later day/time is confirmed
+edge_case_behavior: null
+max_turns: 16

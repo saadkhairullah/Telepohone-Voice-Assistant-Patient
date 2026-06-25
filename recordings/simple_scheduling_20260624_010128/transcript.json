@@ -1,0 +1,137 @@
+[
+  {
+    "speaker": "agent",
+    "text": "Call may be recorded for quality and training purposes.",
+    "start": 0.08
+  },
+  {
+    "speaker": "agent",
+    "text": "Thanks for calling Pivot Point Orthopaedics,",
+    "start": 5.92
+  },
+  {
+    "speaker": "agent",
+    "text": "part of Pretty Good AI. Am I speaking with Maria?",
+    "start": 8.56
+  },
+  {
+    "speaker": "patient",
+    "text": "No. I'm Saad Kairala.",
+    "start": 12.82
+  },
+  {
+    "speaker": "patient",
+    "text": "I'm calling about getting a routine checkup.",
+    "start": 14.82
+  },
+  {
+    "speaker": "agent",
+    "text": "Thanks for letting me know. Saad, are you calling to schedule a checkup for yourself or for someone else?",
+    "start": 20.04
+  },
+  {
+    "speaker": "patient",
+    "text": "For myself, I'm due for a routine checkup.",
+    "start": 26.51
+  },
+  {
+    "speaker": "patient",
+    "text": "Just a general one.",
+    "start": 29.55
+  },
+  {
+    "speaker": "agent",
+    "text": "Please provide your date of birth.",
+    "start": 33.39
+  },
+  {
+    "speaker": "patient",
+    "text": "My date of birth is 04/26/2003.",
+    "start": 36.35
+  },
+  {
+    "speaker": "agent",
+    "text": "Do you have a specific provider you'd like to see for your routine checkup, or are you open to any available provider?",
+    "start": 47.12
+  },
+  {
+    "speaker": "patient",
+    "text": "I'm open to any available provider. Doesn't matter to me. Just whatever works best.",
+    "start": 53.41
+  },
+  {
+    "speaker": "agent",
+    "text": "We have openings for a routine checkup this week. Would you prefer a morning or afternoon appointment?",
+    "start": 61.82
+  },
+  {
+    "speaker": "patient",
+    "text": "Afternoon's fine. What's available on, say, Friday?",
+    "start": 69.1
+  },
+  {
+    "speaker": "agent",
+    "text": "On Friday, we have afternoon openings at 02:30PM,",
+    "start": 81.59
+  },
+  {
+    "speaker": "agent",
+    "text": "3PM, and 03:30PM with doctor Zubigno Lukoski.",
+    "start": 84.95
+  },
+  {
+    "speaker": "patient",
+    "text": "Three",
+    "start": 87.61
+  },
+  {
+    "speaker": "agent",
+    "text": "Would you like to book one of these times?",
+    "start": 88.85
+  },
+  {
+    "speaker": "patient",
+    "text": "yes. I'll take the 03:00 one with doctor Lukoski on Friday.",
+    "start": 91.94
+  },
+  {
+    "speaker": "agent",
+    "text": "Your routine checkup is booked for Friday, June 26 at 3PM.",
+    "start": 109.6
+  },
+  {
+    "speaker": "agent",
+    "text": "Please bring your photo ID, insurance card, a list of your current medications, and any imaging discs you have.",
+    "start": 113.92
+  },
+  {
+    "speaker": "agent",
+    "text": "Is there anything else I can help you with?",
+    "start": 120.24
+  },
+  {
+    "speaker": "patient",
+    "text": "No. That's all. Thanks for taking care of that. Have a good day.",
+    "start": 123.56
+  },
+  {
+    "speaker": "agent",
+    "text": "You're all set for your appointment.",
+    "start": 130.32
+  },
+  {
+    "speaker": "agent",
+    "text": "Have a great day.",
+    "start": 132.17
+  },
+  {
+    "speaker": "patient",
+    "text": "You too.",
+    "start": 134.3
+  },
+  {
+    "speaker": "agent",
+    "text": "Take care.",
+    "start": 137.6
+  }
+]

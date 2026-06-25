@@ -1,0 +1,227 @@
+[
+  {
+    "speaker": "agent",
+    "text": "May be for quality and training purposes.",
+    "start": 0.08
+  },
+  {
+    "speaker": "patient",
+    "text": "I'll hold.",
+    "start": 3.6
+  },
+  {
+    "speaker": "agent",
+    "text": "Thanks for calling Pivot Point Orthopedics,",
+    "start": 5.04
+  },
+  {
+    "speaker": "agent",
+    "text": "part of Pretty Good AI. Am I speaking with Maria?",
+    "start": 7.68
+  },
+  {
+    "speaker": "patient",
+    "text": "No. I'm Saad Kyrilla.",
+    "start": 12.08
+  },
+  {
+    "speaker": "agent",
+    "text": "Thanks for letting me know, Saad. Are you calling for yourself or on behalf of someone else?",
+    "start": 17.25
+  },
+  {
+    "speaker": "patient",
+    "text": "I'm calling for my cell.",
+    "start": 22.77
+  },
+  {
+    "speaker": "agent",
+    "text": "Please provide your date of birth.",
+    "start": 27.97
+  },
+  {
+    "speaker": "patient",
+    "text": "It's 04/26/2003.",
+    "start": 30.78
+  },
+  {
+    "speaker": "agent",
+    "text": "How can I help you today? Saad?",
+    "start": 54.91
+  },
+  {
+    "speaker": "patient",
+    "text": "My lisinopril prescription.",
+    "start": 57.77
+  },
+  {
+    "speaker": "patient",
+    "text": "I'm running low, and I need a refill. My pharmacy is CVS at 110",
+    "start": 59.77
+  },
+  {
+    "speaker": "patient",
+    "text": "West 20th Street, Houston, Texas 77008.",
+    "start": 64.94
+  },
+  {
+    "speaker": "patient",
+    "text": "Can you send it there?",
+    "start": 69.34
+  },
+  {
+    "speaker": "agent",
+    "text": "I could help with your melastinopril",
+    "start": 73.88
+  },
+  {
+    "speaker": "agent",
+    "text": "refill. How many days of medication do you have left? If you are already out, just let me know.",
+    "start": 75.64
+  },
+  {
+    "speaker": "patient",
+    "text": "I'm not quite out yet, but close. Like I said, about a week left. Can you just go ahead and refill it?",
+    "start": 82.24
+  },
+  {
+    "speaker": "agent",
+    "text": "I'll get started on your refill request.",
+    "start": 92.37
+  },
+  {
+    "speaker": "agent",
+    "text": "I have your phone number as (641) 630-0120.",
+    "start": 94.69
+  },
+  {
+    "speaker": "agent",
+    "text": "Is that correct for a callback if the staff needs to reach you?",
+    "start": 100.08
+  },
+  {
+    "speaker": "patient",
+    "text": "Yes. That's correct. You can call me back at six eight two five eight three 07:07",
+    "start": 103.9
+  },
+  {
+    "speaker": "patient",
+    "text": "two if you need to.",
+    "start": 109.74
+  },
+  {
+    "speaker": "agent",
+    "text": "Could you please tell me the name of a pharmacy you want to use for your medication?",
+    "start": 121.11
+  },
+  {
+    "speaker": "agent",
+    "text": "If you know the address, city, or any details, like cross streets or nearby",
+    "start": 125.51
+  },
+  {
+    "speaker": "agent",
+    "text": "doors",
+    "start": 130.35
+  },
+  {
+    "speaker": "agent",
+    "text": "help too.",
+    "start": 131.88
+  },
+  {
+    "speaker": "agent",
+    "text": "If you have their phone or fax number, please share that as well.",
+    "start": 133.56
+  },
+  {
+    "speaker": "patient",
+    "text": "I don't have their phone or fax number. But like I said, it's CVS at 110",
+    "start": 137.13
+  },
+  {
+    "speaker": "patient",
+    "text": "West 20th Street, Houston, Texas",
+    "start": 143.5
+  },
+  {
+    "speaker": "patient",
+    "text": "77008.",
+    "start": 146.22
+  },
+  {
+    "speaker": "agent",
+    "text": "Thanks for the details.",
+    "start": 152.52
+  },
+  {
+    "speaker": "agent",
+    "text": "Let me update your pharmacy information with CVS at 110",
+    "start": 154.04
+  },
+  {
+    "speaker": "agent",
+    "text": "West 20th Street in Houston.",
+    "start": 157.94
+  },
+  {
+    "speaker": "agent",
+    "text": "Please hold on a moment.",
+    "start": 160.03
+  },
+  {
+    "speaker": "agent",
+    "text": "Just to confirm.",
+    "start": 163.06
+  },
+  {
+    "speaker": "patient",
+    "text": "Okay. Please go ahead.",
+    "start": 164.5
+  },
+  {
+    "speaker": "agent",
+    "text": "Your medication refill request has been submitted to the care team for review. It has not been sent to the pharmacy yet.",
+    "start": 177.48
+  },
+  {
+    "speaker": "agent",
+    "text": "Once approved, it will go to CVS at 110 West 20th Street in Houston.",
+    "start": 184.16
+  },
+  {
+    "speaker": "agent",
+    "text": "Do you need any other medications refilled today?",
+    "start": 188.56
+  },
+  {
+    "speaker": "patient",
+    "text": "No. That's it. Just the lisinopril.",
+    "start": 191.97
+  },
+  {
+    "speaker": "patient",
+    "text": "Thanks for your help.",
+    "start": 194.84
+  },
+  {
+    "speaker": "agent",
+    "text": "You're all set for your lisinopril refill. The care team will review your request and contact you if they need anything else. Is there anything else I can help you with today?",
+    "start": 199.28
+  },
+  {
+    "speaker": "patient",
+    "text": "No. That's all. Thanks for your help. Bye.",
+    "start": 211.75
+  },
+  {
+    "speaker": "agent",
+    "text": "Take care. Saud. Have a good day.",
+    "start": 217.4
+  },
+  {
+    "speaker": "patient",
+    "text": "You too. Bye.",
+    "start": 220.8
+  }
+]

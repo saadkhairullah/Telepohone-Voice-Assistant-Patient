@@ -1,0 +1,102 @@
+[
+  {
+    "speaker": "agent",
+    "text": "Call may be recorded for quality and training purposes.",
+    "start": 0.08
+  },
+  {
+    "speaker": "patient",
+    "text": "Hello? I'm calling about",
+    "start": 4.56
+  },
+  {
+    "speaker": "agent",
+    "text": "Thanks for calling Pivot Point Orthopaedics,",
+    "start": 5.84
+  },
+  {
+    "speaker": "agent",
+    "text": "part of Pretty Good AI. Am I speaking with Maria?",
+    "start": 8.24
+  },
+  {
+    "speaker": "patient",
+    "text": "hi.",
+    "start": 9.04
+  },
+  {
+    "speaker": "patient",
+    "text": "No. I'm Marcus Bennett. So about my hemorrhoid,",
+    "start": 12.34
+  },
+  {
+    "speaker": "patient",
+    "text": "do you think I should be worried if it's itching like this? Should I be doing something specific or just trying to manage the symptoms?",
+    "start": 16.02
+  },
+  {
+    "speaker": "agent",
+    "text": "I can't give medical advice, but",
+    "start": 25.64
+  },
+  {
+    "speaker": "agent",
+    "text": "I recommend reaching out to your primary care provider about your symptoms.",
+    "start": 28.65
+  },
+  {
+    "speaker": "agent",
+    "text": "Pivot Point Orthopedics focuses on joint, muscle, and bone conditions.",
+    "start": 32.49
+  },
+  {
+    "speaker": "agent",
+    "text": "If you'd like, I can help you schedule an appointment with your doctor or connect you to your clinic for further guidance.",
+    "start": 36.65
+  },
+  {
+    "speaker": "agent",
+    "text": "Would you like to do that?",
+    "start": 42.33
+  },
+  {
+    "speaker": "patient",
+    "text": "I guess",
+    "start": 45.41
+  },
+  {
+    "speaker": "patient",
+    "text": "I mean, I just wanna know if I should be really concerned about this or if it's just something I can, you you know, try to take care of on my own. But if you're not going to give me advice, then, yeah, connecting me to the clinic might be the best thing to do, I suppose.",
+    "start": 47.41
+  },
+  {
+    "speaker": "agent",
+    "text": "I understand your concern.",
+    "start": 63.38
+  },
+  {
+    "speaker": "agent",
+    "text": "I'll connect you to our clinic support team so you can discuss your symptoms with someone who can help. Please stay on the line.",
+    "start": 65.22
+  },
+  {
+    "speaker": "agent",
+    "text": "Connecting you to a representative.",
+    "start": 72.02
+  },
+  {
+    "speaker": "agent",
+    "text": "Please wait.",
+    "start": 74.02
+  },
+  {
+    "speaker": "patient",
+    "text": "Take your time.",
+    "start": 74.49
+  },
+  {
+    "speaker": "agent",
+    "text": "Hello. You've reached the Pretty Good AI test line. Goodbye.",
+    "start": 76.89
+  }
+]
