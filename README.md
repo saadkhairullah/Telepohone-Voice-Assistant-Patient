@@ -1,4 +1,5 @@
 # PGAI Voice Bot — Patient Simulator
+# Used Number: +16149530316
 
 An outbound voice bot that calls a healthcare scheduling line and role-plays a
 **patient** to stress-test the agent on the other end. It holds a real-time spoken
